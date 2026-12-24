@@ -3,9 +3,10 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-ResNet--101-ee4c2c.svg)](https://pytorch.org/)
 [![Gradio](https://img.shields.io/badge/Gradio-Web%20App-orange.svg)](https://www.gradio.app/)
+[![Hugging Face Spaces](https://img.shields.io/badge/Live%20Demo-Hugging%20Face%20Spaces-yellow.svg)](https://huggingface.co/spaces/skiessq/GeoLoq)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-GeoLoq is a two-stage computer vision pipeline that predicts the **country** (19 classes) and, when located in Portugal, the **Portuguese city** (8 classes) from street-view imagery. It uses ImageNet-pretrained **ResNet-101** transfer learning, compares **ABC**, **PSO**, and **Grid Search** hyperparameter optimization, and explains every prediction with **Grad-CAM** heatmaps through an interactive **Gradio** web interface.
+GeoLoq is a two-stage computer vision pipeline that predicts the **country** (19 classes) and, when located in Portugal, the **Portuguese city** (8 classes) from street-view imagery. It uses ImageNet-pretrained **ResNet-101** transfer learning, compares **ABC**, **PSO**, and **Grid Search** hyperparameter optimization, and explains every prediction with **Grad-CAM** heatmaps through an interactive **Gradio** web interface — try the **[live demo on Hugging Face Spaces](https://huggingface.co/spaces/skiessq/GeoLoq)**.
 
 ---
 
@@ -158,7 +159,9 @@ python scripts/optimize_pso.py --model train_countries --fractions 1.0
 
 ### 5. Run the Gradio App Locally
 
-Model weights (`.pth`) are not committed to this repository. Once trained into `outputs/` (or pointed to via `GEOLOQ_COUNTRY_MODEL` / `GEOLOQ_CITY_MODEL`), launch the web UI with:
+A hosted demo is already live at **[huggingface.co/spaces/skiessq/GeoLoq](https://huggingface.co/spaces/skiessq/GeoLoq)**.
+
+Model weights (`.pth`) are not committed to this repository. Once trained into `outputs/` (or pointed to via `GEOLOQ_COUNTRY_MODEL` / `GEOLOQ_CITY_MODEL`), launch the web UI locally with:
 
 ```bash
 python app.py
