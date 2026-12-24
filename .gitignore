@@ -1,0 +1,30 @@
+# Datasets & archives
+dataset/
+*.rar
+*.zip
+*.tar.gz
+
+# Model checkpoints & experiment outputs
+*.pth
+*.pt
+*.ckpt
+*.onnx
+models/
+outputs/
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
