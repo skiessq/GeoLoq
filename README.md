@@ -1,4 +1,4 @@
-# GeoLoq — Visual Geolocation with PyTorch & Grad-CAM
+# GeoLoq: Visual Geolocation with PyTorch & Grad-CAM
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-ResNet--101-ee4c2c.svg)](https://pytorch.org/)
@@ -6,7 +6,7 @@
 [![Hugging Face Spaces](https://img.shields.io/badge/Live%20Demo-Hugging%20Face%20Spaces-yellow.svg)](https://huggingface.co/spaces/skiessq/GeoLoq)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-GeoLoq is a two-stage computer vision pipeline that predicts the **country** (19 classes) and, when located in Portugal, the **Portuguese city** (8 classes) from street-view imagery. It uses ImageNet-pretrained **ResNet-101** transfer learning, compares **ABC**, **PSO**, and **Grid Search** hyperparameter optimization, and explains every prediction with **Grad-CAM** heatmaps through an interactive **Gradio** web interface — try the **[live demo on Hugging Face Spaces](https://huggingface.co/spaces/skiessq/GeoLoq)**.
+GeoLoq is a two-stage computer vision pipeline that predicts the **country** (19 classes) and, when located in Portugal, the **Portuguese city** (8 classes) from street-view imagery. It uses ImageNet-pretrained **ResNet-101** transfer learning, compares **ABC**, **PSO**, and **Grid Search** hyperparameter optimization, and explains every prediction with **Grad-CAM** heatmaps through an interactive **Gradio** web interface, try the **[live demo on Hugging Face Spaces](https://huggingface.co/spaces/skiessq/GeoLoq)**.
 
 ---
 
